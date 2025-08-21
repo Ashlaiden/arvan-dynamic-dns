@@ -4,7 +4,7 @@ import aiohttp
 
 
 class API():
-    API_GATEWAY_PATH = "https://napi.arvancloud.com"
+    API_GATEWAY_PATH = "https://napi.arvancloud.ir"
 
     def __init__(self, key: str, path: str, session: aiohttp.ClientSession = None):
         self.key = key
